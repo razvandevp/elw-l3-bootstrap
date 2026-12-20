@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bistro Lanterna, restaurant și bar în centrul Clujului: paste făcute în casă, pizza la cuptor, cocktailuri și seri de muzică live.">
+    <meta name="keywords" content="restaurant Cluj, bar Cluj, bistro, paste, pizza, cocktailuri, muzică live, rezervări">
+    <meta name="author" content="Răzvan Dragoste">
+    <title>Bistro Lanterna | Restaurant și bar în Cluj-Napoca</title>
+
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Meniu de navigație -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top meniu">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/logo.svg" alt="Logo Bistro Lanterna, o lanternă aurie" width="40" height="40" class="me-2">
+                Bistro Lanterna
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal"
+                aria-controls="meniuPrincipal" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meniuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#meniu">Meniu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bar">Bar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evenimente">Evenimente</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rezervari">Rezervări</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header cu carusel -->
+    <header id="acasa">
+        <div id="caruselLanterna" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#caruselLanterna" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imaginea 1"></button>
+                <button type="button" data-bs-target="#caruselLanterna" data-bs-slide-to="1" aria-label="Imaginea 2"></button>
+                <button type="button" data-bs-target="#caruselLanterna" data-bs-slide-to="2" aria-label="Imaginea 3"></button>
+                <button type="button" data-bs-target="#caruselLanterna" data-bs-slide-to="3" aria-label="Imaginea 4"></button>
+                <button type="button" data-bs-target="#caruselLanterna" data-bs-slide-to="4" aria-label="Imaginea 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="5000">
+                    <img src="img/carusel-1.jpg" class="d-block w-100" alt="Barul Bistro Lanterna seara, cu lumini calde și scaune înalte" width="1600" height="700">
+                    <div class="carousel-caption">
+                        <h1>Bistro Lanterna</h1>
+                        <p>Mâncare bună, băuturi pe măsură și un loc în care rămâi mai mult decât ai plănuit.</p>
+                        <a href="#rezervari" class="btn btn-auriu">Rezervă o masă</a>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="img/carusel-2.jpg" class="d-block w-100" alt="Sala de mese a restaurantului, cu mese de lemn și lumină naturală" width="1600" height="700">
+                    <div class="carousel-caption">
+                        <h2 class="h1">O sală pentru orice ocazie</h2>
+                        <p>Prânz cu colegii, cină în doi sau o aniversare cu toată gașca.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="img/carusel-3.jpg" class="d-block w-100" alt="Pizza cu mozzarella și roșii, scoasă din cuptor" width="1600" height="700">
+                    <div class="carousel-caption">
+                        <h2 class="h1">Pizza la cuptorul cu lemne</h2>
+                        <p>Aluat lăsat la dospit 48 de ore și ingrediente de la producători din Transilvania.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="img/carusel-4.jpg" class="d-block w-100" alt="Patru cocktailuri colorate așezate pe tejgheaua barului" width="1600" height="700">
+                    <div class="carousel-caption">
+                        <h2 class="h1">Cocktailuri de autor</h2>
+                        <p>Barmanii noștri pregătesc în fiecare lună câte o rețetă nouă.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="5000">
+                    <img src="img/carusel-5.jpg" class="d-block w-100" alt="Prieteni care împart mai multe feluri de mâncare la aceeași masă" width="1600" height="700">
+                    <div class="carousel-caption">
+                        <h2 class="h1">Mâncarea e mai bună împărțită</h2>
+                        <p>Platouri mari pentru grupuri, la prețuri prietenoase pentru studenți.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselLanterna" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea anterioară</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselLanterna" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea următoare</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Secțiunea 1: Despre noi (două coloane) -->
+        <section id="despre" class="sectiune">
+            <div class="container">
+                <h2 class="titlu-sectiune">Despre noi</h2>
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <h3>Cum a început totul</h3>
+                        <p>Bistro Lanterna s-a deschis în 2021, pe o stradă liniștită din centrul Clujului, la câțiva pași de Piața Muzeului. Am pornit de la o idee simplă: un loc în care poți mânca bine fără să plătești cât la un restaurant de lux și în care nimeni nu te grăbește să eliberezi masa.</p>
+                        <p>Numele vine de la lanterna veche de fier găsită în pivniță când am renovat clădirea. Am curățat-o, am pus-o la intrare și de atunci aprindem lumina în fiecare seară, ca semn că bucătăria e deschisă.</p>
+                        <h3>Ce găsești la noi</h3>
+                        <ul>
+                            <li>paste făcute în casă în fiecare dimineață;</li>
+                            <li>pizza coaptă la cuptorul cu lemne;</li>
+                            <li>legume și brânzeturi de la producători din jurul Clujului;</li>
+                            <li>un bar cu bere artizanală, vinuri românești și cocktailuri.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="img/despre-bucatarie.jpg" class="img-fluid rounded shadow-sm" alt="Bucătăria deschisă a restaurantului, cu blat de lucru și rafturi" width="800" height="600">
+                            </div>
+                            <div class="col-6">
+                                <img src="img/despre-sala.jpg" class="img-fluid rounded shadow-sm" alt="Interiorul bistroului seara, cu mese și lumini calde" width="800" height="600">
+                            </div>
+                        </div>
+                        <p class="mt-3 citat">„Vrem ca oamenii să plece de la noi sătui și cu chef să revină.” <br><span>Ioana, bucătarul șef</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secțiunea 2: Meniu (patru coloane, carduri) -->
+        <section id="meniu" class="sectiune sectiune-inchisa">
+            <div class="container">
+                <h2 class="titlu-sectiune">Meniu</h2>
+                <p class="text-center mb-5">Câteva dintre preparatele preferate ale clienților noștri. Meniul complet se schimbă în funcție de sezon.</p>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100 card-meniu">
+                            <div class="card-header">Fel principal</div>
+                            <img src="img/meniu-paste.jpg" class="card-img-top" alt="Farfurie cu spaghete în sos de roșii și busuioc" width="600" height="400">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Spaghete pomodoro</h3>
+                                <p class="card-text">Paste făcute în casă, sos de roșii coapte, busuioc proaspăt și parmezan.</p>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="pret">38 lei / porție</span>
+                                <span class="badge text-bg-success">Recomandarea casei</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 card-meniu">
+                            <div class="card-header">Pizza</div>
+                            <img src="img/meniu-pizza.jpg" class="card-img-top" alt="Pizza cu salam, ciuperci și mozzarella" width="600" height="400">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Pizza Lanterna</h3>
+                                <p class="card-text">Mozzarella, salam picant, ciuperci și ardei copt, pe aluat dospit 48 de ore.</p>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="pret">45 lei / pizza</span>
+                                <span class="badge text-bg-danger">Ofertă: -20% luni</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 card-meniu">
+                            <div class="card-header">Burgeri</div>
+                            <img src="img/meniu-burger.jpg" class="card-img-top" alt="Burger cu carne de vită, cheddar și salată" width="600" height="400">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Burger clasic</h3>
+                                <p class="card-text">Carne de vită maturată, cheddar, ceapă caramelizată și cartofi prăjiți la cuptor.</p>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="pret">42 lei / meniu</span>
+                                <span class="badge text-bg-warning">Nou</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 card-meniu">
+                            <div class="card-header">Desert</div>
+                            <img src="img/meniu-tort.jpg" class="card-img-top" alt="Felie de tort de ciocolată cu o căpșună deasupra" width="600" height="400">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Tort de ciocolată</h3>
+                                <p class="card-text">Blat umed de cacao, cremă de ciocolată neagră și căpșuni proaspete.</p>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                <span class="pret">22 lei / felie</span>
+                                <span class="badge text-bg-secondary">Doar în weekend</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secțiunea 3: Bar (trei coloane) -->
+        <section id="bar" class="sectiune">
+            <div class="container">
+                <h2 class="titlu-sectiune">Bar</h2>
+                <p class="text-center mb-5">Barul se deschide la ora 12:00 și rămâne deschis până la ultimul client, în limita programului.</p>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="bautura">
+                            <img src="img/bar-cocktail.jpg" class="img-fluid rounded mb-3" alt="Cocktail cu gin și lămâie într-un pahar înalt" width="600" height="400">
+                            <h3>Cocktailuri</h3>
+                            <p>Clasice precum Negroni sau Mojito, dar și rețete create de barmanii noștri. În fiecare lună avem un cocktail nou, inspirat din fructele sezonului.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="bautura">
+                            <img src="img/bar-bere.jpg" class="img-fluid rounded mb-3" alt="Două halbe de bere rece pe o masă de lemn" width="600" height="400">
+                            <h3>Bere artizanală</h3>
+                            <p>Opt tipuri de bere la draft, de la micro-berării din Cluj, Sibiu și Brașov. Dacă nu știi ce să alegi, cere un platou de degustare cu patru pahare mici.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="bautura">
+                            <img src="img/bar-cafea.jpg" class="img-fluid rounded mb-3" alt="Barista care toarnă lapte într-o ceașcă de cafea" width="600" height="400">
+                            <h3>Cafea de specialitate</h3>
+                            <p>Boabe prăjite local, espresso, flat white și cold brew vara. Studenții primesc 10% reducere la cafea pe baza carnetului.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secțiunea 4: Evenimente (două coloane) -->
+        <section id="evenimente" class="sectiune sectiune-deschisa">
+            <div class="container">
+                <h2 class="titlu-sectiune">Evenimente</h2>
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5 order-lg-2">
+                        <img src="img/evenimente.jpg" class="img-fluid rounded shadow" alt="Grup de prieteni care ciocnesc halbe de bere la bar" width="800" height="600">
+                    </div>
+                    <div class="col-lg-7 order-lg-1">
+                        <h3>În fiecare săptămână</h3>
+                        <p>Seara, Bistro Lanterna se transformă într-un loc de întâlnire. Avem un program fix, ca să știi mereu la ce să te aștepți:</p>
+                        <ol>
+                            <li><strong>Marți:</strong> seară de jocuri de societate, cu peste 40 de jocuri pe raft.</li>
+                            <li><strong>Joi:</strong> quiz în echipe, cu premii pentru primele trei locuri.</li>
+                            <li><strong>Vineri:</strong> muzică live, acustic sau jazz, de la ora 20:00.</li>
+                            <li><strong>Duminică:</strong> brunch de familie, între 10:00 și 14:00.</li>
+                        </ol>
+                        <h3>Evenimente private</h3>
+                        <p>Sala de la etaj are 40 de locuri și poate fi închiriată pentru aniversări, majorate sau petreceri de firmă. Pregătim un meniu special împreună cu tine și ne ocupăm de decor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secțiunea 5: Rezervări și program (patru coloane) -->
+        <section id="rezervari" class="sectiune">
+            <div class="container">
+                <h2 class="titlu-sectiune">Rezervări și program</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 text-center">
+                    <div class="col">
+                        <div class="info">
+                            <i class="bi bi-clock" aria-hidden="true"></i>
+                            <h3 class="h5">Program</h3>
+                            <p>Luni până joi: 12:00 la 23:00<br>Vineri și sâmbătă: 12:00 la 01:00<br>Duminică: 10:00 la 22:00</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="info">
+                            <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                            <h3 class="h5">Adresă</h3>
+                            <p>Strada Lanternei nr. 7<br>Cluj-Napoca</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="info">
+                            <i class="bi bi-telephone" aria-hidden="true"></i>
+                            <h3 class="h5">Telefon</h3>
+                            <p>Rezervări între 10:00 și 20:00<br><a href="tel:+40700000000">0700 000 000</a></p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="info">
+                            <i class="bi bi-envelope" aria-hidden="true"></i>
+                            <h3 class="h5">E-mail</h3>
+                            <p>Pentru grupuri mai mari de 8 persoane<br><a href="mailto:rezervari@bistrolanterna.ro">rezervari@bistrolanterna.ro</a></p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-center mt-4">Rezervările se confirmă telefonic. Te rugăm să ne anunți dacă întârzii mai mult de 15 minute.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="subsol">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h2 class="h5">Bistro Lanterna</h2>
+                    <p>Restaurant și bar în centrul Clujului. Site realizat ca temă pentru cursul Editare în limbaje Web, restaurantul este fictiv.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="h5">Contact</h2>
+                    <p>Strada Lanternei nr. 7, Cluj-Napoca<br>
+                        Telefon: <a href="tel:+40700000000">0700 000 000</a><br>
+                        E-mail: <a href="mailto:contact@bistrolanterna.ro">contact@bistrolanterna.ro</a></p>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="h5">Urmărește-ne</h2>
+                    <div class="social">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0 copyright">&copy; 2026 Bistro Lanterna. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
